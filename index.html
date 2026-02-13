@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood & Activity Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mood & Activity Tracker</h1>
+
+    <label>Date</label>
+    <input type="date" id="date">
+
+    <label>Mood</label>
+    <select id="mood">
+        <option>Happy</option>
+        <option>Calm</option>
+        <option>Stressed</option>
+        <option>Sad</option>
+        <option>Productive</option>
+    </select>
+
+    <label>Activity</label>
+    <input type="text" id="activity">
+
+    <label>Note</label>
+    <textarea id="note"></textarea>
+
+    <button onclick="saveEntry()">Save</button>
+    <button onclick="clearEntries()">Clear</button>
+
+    <h2>Your Entries</h2>
+    <div id="entries"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
